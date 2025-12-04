@@ -218,7 +218,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 👨‍💻 Author
 
-**Tebogo Music**
+**Tebogo Musi**
 
 - 🐙 GitHub: [@tebogo222](https://github.com/tebogo222)
 - 📧 Feel free to reach out with questions or suggestions!
@@ -238,7 +238,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **[⬆ Back to top](#-tic-tac-toe)**
 
-Made with ❤️ by [Tebogo Music](https://github.com/tebogo222)
+Made with ❤️ by [Tebogo Musi](https://github.com/tebogo222)
 
 </div>
 
